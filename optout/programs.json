@@ -1,0 +1,1433 @@
+{
+ "checked": "2026-12-03",
+ "regions": [
+  {
+   "id": "US",
+   "name": "United States",
+   "flag": "🇺🇸",
+   "subLabel": "State",
+   "subregions": [
+    {
+     "id": "AL",
+     "name": "Alabama",
+     "programs": [],
+     "note": "No statewide program. Tribal casinos run self-exclusion at each property."
+    },
+    {
+     "id": "AK",
+     "name": "Alaska",
+     "programs": [],
+     "note": "No statewide program. Only charitable gaming is legal."
+    },
+    {
+     "id": "AZ",
+     "name": "Arizona",
+     "programs": [
+      {
+       "name": "Event Wagering and Fantasy Self-Exclusion",
+       "by": "Arizona Department of Gaming",
+       "covers": "Online sports betting and fantasy",
+       "url": "https://gaming.az.gov/exclude"
+      },
+      {
+       "name": "Tribal Casino Self-Exclusion",
+       "by": "Arizona Department of Gaming",
+       "covers": "Tribal casinos",
+       "url": "https://gaming.az.gov/self-exclusion"
+      }
+     ]
+    },
+    {
+     "id": "AR",
+     "name": "Arkansas",
+     "programs": [],
+     "note": "No statewide list. Ask each casino (Oaklawn, Saracen, Southland) to self-exclude you, and use the self-exclusion inside each sportsbook app."
+    },
+    {
+     "id": "CA",
+     "name": "California",
+     "programs": [
+      {
+       "name": "Cardroom Self-Exclusion",
+       "by": "California DOJ Bureau of Gambling Control",
+       "covers": "Licensed cardrooms only",
+       "url": "https://oag.ca.gov/gambling/exclusion_self",
+       "how": "Online",
+       "terms": "1 year or lifetime. Can't be cancelled early"
+      }
+     ],
+     "note": "Tribal casinos run their own programs."
+    },
+    {
+     "id": "CO",
+     "name": "Colorado",
+     "programs": [
+      {
+       "name": "BetSmart Self-Exclusion",
+       "by": "Colorado Division of Gaming",
+       "covers": "Casinos and all licensed sports betting",
+       "url": "https://betsmart.colorado.gov/self-exclusion",
+       "how": "Online form, PDF by email or mail, or in person in Lakewood",
+       "terms": "1, 3 or 5 years. You stay on the list until you ask to come off",
+       "form": "https://betsmart.colorado.gov/sites/betsmart/files/documents/DR_9681_e_wo_0.pdf"
+      }
+     ]
+    },
+    {
+     "id": "CT",
+     "name": "Connecticut",
+     "programs": [
+      {
+       "name": "Gaming Self-Exclusion",
+       "by": "Connecticut Department of Consumer Protection",
+       "covers": "Online casino, sports, fantasy, keno and lottery",
+       "url": "https://portal.ct.gov/gaming/self-exclusion",
+       "terms": "1 or 5 years, or lifetime",
+       "how": "Online through the state's sign-up link"
+      }
+     ],
+     "note": "Foxwoods and Mohegan Sun run separate in-person programs."
+    },
+    {
+     "id": "DE",
+     "name": "Delaware",
+     "programs": [
+      {
+       "name": "Delaware Self-Exclusion Program",
+       "by": "Delaware Lottery",
+       "covers": "The three casinos, online casino and online sports",
+       "url": "https://www.delottery.com/More/Table-Games/Self-Exclusion-Program",
+       "how": "By appointment at the Lottery office in Dover",
+       "terms": "1 or 5 years, or lifetime",
+       "phone": "3027441669"
+      }
+     ]
+    },
+    {
+     "id": "DC",
+     "name": "District of Columbia",
+     "programs": [
+      {
+       "name": "Self-Exclusion Program",
+       "by": "DC Office of Lottery and Gaming",
+       "covers": "Lottery, retail sportsbooks and mobile betting",
+       "url": "https://dclottery.com/player-resources/play-responsibly/self-exclusion-program",
+       "how": "Online, at a licensed sportsbook, or by appointment",
+       "terms": "1 year minimum, or 18 months, 3 or 5 years. Can't be shortened",
+       "needs": [
+        "Social Security number",
+        "A government photo ID",
+        "Your address, phone and email"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "FL",
+     "name": "Florida",
+     "programs": [],
+     "note": "No statewide self-exclusion list. Ask at each pari-mutuel or cardroom you use. Seminole and Hard Rock run their own program."
+    },
+    {
+     "id": "GA",
+     "name": "Georgia",
+     "programs": [
+      {
+       "name": "Play Break",
+       "by": "Georgia Lottery",
+       "covers": "Online and mobile lottery only",
+       "url": "https://www.galottery.com/en-us/myaccount/self-exclusion.html",
+       "terms": "3 or 6 months, or 1, 2, 5 or 10 years. Can't be reversed",
+       "how": "Sign in to your Players Club account, then My Account, then Play Break"
+      }
+     ]
+    },
+    {
+     "id": "HI",
+     "name": "Hawaii",
+     "programs": [],
+     "note": "All gambling is banned in Hawaii, so there is no program."
+    },
+    {
+     "id": "ID",
+     "name": "Idaho",
+     "programs": [],
+     "note": "No statewide program. Tribal casinos may run their own."
+    },
+    {
+     "id": "IL",
+     "name": "Illinois",
+     "programs": [
+      {
+       "name": "Self-Exclusion Program",
+       "by": "Illinois Gaming Board",
+       "covers": "Casinos and sports betting",
+       "url": "https://igb.illinois.gov/help-for-problem-gamblers/self-exclusion-program.html",
+       "terms": "5 years minimum",
+       "how": "In person only, at an IGB office in any Illinois casino. No appointment needed. About 30 to 45 minutes",
+       "needs": [
+        "A driver's license or state ID"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "IN",
+     "name": "Indiana",
+     "programs": [
+      {
+       "name": "Voluntary Exclusion Program",
+       "by": "Indiana Gaming Commission",
+       "covers": "Casinos",
+       "url": "https://www.in.gov/igc/voluntary-exclusion-program/",
+       "how": "Online with an ID check, at any Indiana casino, or at the IGC office",
+       "terms": "1 or 5 years, or lifetime",
+       "needs": [
+        "A copy of a government photo ID",
+        "A photo of you"
+       ]
+      },
+      {
+       "name": "Internet Self-Restriction Program",
+       "by": "Indiana Gaming Commission",
+       "covers": "Online sports betting",
+       "url": "https://www.in.gov/igc/internet-self-restriction-program/",
+       "how": "Online"
+      }
+     ]
+    },
+    {
+     "id": "IA",
+     "name": "Iowa",
+     "programs": [
+      {
+       "name": "Self-Exclusion Program",
+       "by": "Iowa Racing and Gaming Commission",
+       "covers": "Casinos, racetracks, sports and fantasy",
+       "url": "https://irgc.iowa.gov/self-exclusion-program",
+       "terms": "5 years or lifetime",
+       "how": "Download the enrollment form from the IRGC site",
+       "form": "https://irgc.iowa.gov/media/34/download?inline"
+      }
+     ]
+    },
+    {
+     "id": "KS",
+     "name": "Kansas",
+     "programs": [
+      {
+       "name": "Sports Wagering Exclusion Program",
+       "by": "Kansas Racing and Gaming Commission",
+       "covers": "Online and retail sports betting",
+       "url": "https://krgc.kansas.gov/problem-gambling/sports-wagering-exclusion-program/",
+       "how": "Email the commission, then upload the form and your ID through their secure link",
+       "needs": [
+        "The completed Sports Wagering Exclusion Form",
+        "A photo or scan of a government photo ID"
+       ],
+       "form": "https://krgc.kansas.gov/wp-content/uploads/2025/10/Sports_Wagering_Exclusion_Form.pdf"
+      },
+      {
+       "name": "Voluntary Exclusion Program",
+       "by": "Kansas Racing and Gaming Commission",
+       "covers": "In-person casino play",
+       "url": "https://krgc.kansas.gov/problem-gambling/voluntary-exclusion-program/",
+       "terms": "2 years or lifetime",
+       "how": "At any state-owned Kansas casino (ask for a KRGC agent) or by appointment in Topeka"
+      }
+     ]
+    },
+    {
+     "id": "KY",
+     "name": "Kentucky",
+     "programs": [
+      {
+       "name": "Sportsbook Self-Exclusion (each app)",
+       "by": "Kentucky Horse Racing and Gaming Corporation",
+       "covers": "Each licensed online sportsbook in Kentucky, one at a time",
+       "url": "https://khrc.ky.gov/Documents/OnlineSelfExclusion.pdf",
+       "how": "The state's list links straight to each sportsbook's self-exclusion page",
+       "steps": [
+        "Open the state's list of licensed sportsbooks.",
+        "Tap the self-exclusion link for every app you have used.",
+        "Choose your term in each app. Caesars, for example, has a 12-month minimum."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "LA",
+     "name": "Louisiana",
+     "programs": [
+      {
+       "name": "Voluntary Self-Exclusion",
+       "by": "Louisiana Gaming Control Board",
+       "covers": "Casinos and sports betting",
+       "url": "https://lgcb.dps.louisiana.gov/voluntary-exclusions/",
+       "how": "In person only, at the State Police Gaming Enforcement office in Baton Rouge",
+       "phone": "18882958450",
+       "form": "https://lgcb.dps.louisiana.gov/media/marptxjv/requestforselfexclusion.pdf?d=85042"
+      }
+     ]
+    },
+    {
+     "id": "ME",
+     "name": "Maine",
+     "programs": [
+      {
+       "name": "Self-Exclusion through ADEPT",
+       "by": "Maine Gambling Control Unit",
+       "covers": "Casinos and sports betting",
+       "url": "https://adeptme.org/problem-gambling/",
+       "how": "Contact ADEPT's coordinator. She emails you the form and finishes it with you over Zoom, or go in person",
+       "terms": "1, 3 or 5 years, or lifetime (for sports, finish a shorter term first)",
+       "phone": "2076205229"
+      }
+     ]
+    },
+    {
+     "id": "MD",
+     "name": "Maryland",
+     "programs": [
+      {
+       "name": "Voluntary Exclusion Program",
+       "by": "Maryland Lottery and Gaming",
+       "covers": "Maryland Lottery games and all Maryland casinos",
+       "url": "https://www.mdgaming.com/welcome/responsible-gambling/voluntary-exclusion-program/",
+       "terms": "2 years or lifetime",
+       "how": "In person"
+      }
+     ]
+    },
+    {
+     "id": "MA",
+     "name": "Massachusetts",
+     "programs": [
+      {
+       "name": "Voluntary Self-Exclusion",
+       "by": "Massachusetts Gaming Commission",
+       "covers": "Casinos, sports betting and iLottery",
+       "url": "https://massgaming.com/about/voluntary-self-exclusion/",
+       "how": "By phone 24/7 at 1-800-426-1234, chat at playwell.org, by video, or at a PlayWell center",
+       "terms": "1, 3 or 5 years, or lifetime (lifetime only after a shorter term). It doesn't end on its own",
+       "phone": "18004261234",
+       "needs": [
+        "A government photo ID with your signature"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "MI",
+     "name": "Michigan",
+     "programs": [
+      {
+       "name": "Responsible Gaming Database",
+       "by": "Michigan Gaming Control Board",
+       "covers": "Online casino and sports betting",
+       "url": "https://www.michigan.gov/mgcb/resources/responsible-gaming",
+       "terms": "1 or 5 years",
+       "how": "PDF application on the page",
+       "form": "https://www.michigan.gov/mgcb/-/media/Project/Websites/mgcb/Disassociated-Persons-Forms/Internet-Gaming-and-Sports-Betting-Responsible-Gaming-Database-Application.pdf?rev=891aac55bd294b578199505a9a2102f4&hash=BE6AA03B05669055F2D8F2DD4BE43102"
+      },
+      {
+       "name": "Disassociated Persons List",
+       "by": "Michigan Gaming Control Board",
+       "covers": "Detroit commercial casinos",
+       "url": "https://www.michigan.gov/mgcb/resources/responsible-gaming",
+       "terms": "Lifetime",
+       "how": "PDF application on the page. Removal can be requested after 5 years",
+       "form": "https://www.michigan.gov/mgcb/-/media/Project/Websites/mgcb/Disassociated-Persons-Forms/Disassociated-Persons-List-Application-Form.pdf?rev=5c746e37ed3547f7b4115cf4d0fc5d42&hash=ABAD917E2E9EFB4E148708BE09B680A5"
+      }
+     ],
+     "note": "Tribal casinos enroll separately. Michigan also gives residents free Gamban blocking software."
+    },
+    {
+     "id": "MN",
+     "name": "Minnesota",
+     "programs": [],
+     "note": "No statewide program. All casinos are tribal and run their own."
+    },
+    {
+     "id": "MS",
+     "name": "Mississippi",
+     "programs": [
+      {
+       "name": "Voluntary Self-Exclusion",
+       "by": "Mississippi Gaming Commission",
+       "covers": "State-regulated casinos",
+       "url": "https://selfexclusionforms.msgamingcommission.com/",
+       "terms": "3 years minimum",
+       "how": "Online"
+      }
+     ]
+    },
+    {
+     "id": "MO",
+     "name": "Missouri",
+     "programs": [
+      {
+       "name": "List of Disassociated Persons",
+       "by": "Missouri Gaming Commission",
+       "covers": "Casinos, sports and fantasy",
+       "url": "https://www.mgc.dps.mo.gov/DAP/dap_faq.html",
+       "terms": "Permanent. Removal can be requested after 5 years",
+       "how": "Online or in person"
+      }
+     ]
+    },
+    {
+     "id": "MT",
+     "name": "Montana",
+     "programs": [],
+     "note": "No central statewide program. Contact each licensed venue, or the Montana Council on Problem Gambling at 888-900-9979."
+    },
+    {
+     "id": "NE",
+     "name": "Nebraska",
+     "programs": [
+      {
+       "name": "National Voluntary Self-Exclusion Program (NVSEP)",
+       "by": "Nebraska Racing and Gaming Commission, through idPair",
+       "covers": "Casinos and racing",
+       "url": "https://www.nvsep.org/",
+       "how": "Online through NVSEP",
+       "steps": [
+        "Tap Self-Exclude Now on the NVSEP site.",
+        "Pick the states and programs you want covered.",
+        "Submit the forms online. NVSEP adds a free online notary where a state needs one."
+       ],
+       "filesForYou": true
+      }
+     ]
+    },
+    {
+     "id": "NV",
+     "name": "Nevada",
+     "programs": [],
+     "note": "No statewide program for Nevada casinos. Online casino and poker sites must offer self-exclusion inside your account. Ask each casino you visit."
+    },
+    {
+     "id": "NH",
+     "name": "New Hampshire",
+     "programs": [
+      {
+       "name": "iLottery Self-Exclusion",
+       "by": "New Hampshire Lottery Commission",
+       "covers": "NH iLottery and My603Rewards in the NH Lottery app",
+       "url": "https://nhlottery.freshdesk.com/support/solutions/articles/156000372676-how-do-i-set-up-self-exclusion-",
+       "how": "Inside your NH iLottery account",
+       "note": "It can't be undone until your chosen time is up."
+      }
+     ],
+     "note": "Sports betting in New Hampshire runs through DraftKings, so self-exclude in the DraftKings app too. The state is setting up one central list for all gaming."
+    },
+    {
+     "id": "NJ",
+     "name": "New Jersey",
+     "programs": [
+      {
+       "name": "Self-Exclusion Program",
+       "by": "New Jersey Division of Gaming Enforcement",
+       "covers": "Casinos, online casino and sports betting",
+       "url": "https://www.njportal.com/dge/selfexclusion",
+       "terms": "1 year minimum, or 5 years or lifetime",
+       "how": "Online for online casinos and sportsbooks. In person or by video for casinos and racetracks too",
+       "phone": "18337884343",
+       "steps": [
+        "Pick Internet Gaming and Sports Wagering, or Property Self-Exclusion, on the state portal.",
+        "Follow the online instructions, or call 1-833-788-4343 to set up a video or in-person meeting.",
+        "Choose 1 year or 5 years. You can only ask to come off after it ends."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "NM",
+     "name": "New Mexico",
+     "programs": [
+      {
+       "name": "Statewide Self-Exclusion",
+       "by": "New Mexico Gaming Control Board",
+       "covers": "Casinos and racetracks",
+       "url": "https://www.gcb.nm.gov/schedule-meeting-for-self-exclusion/",
+       "how": "In person, by appointment in Albuquerque",
+       "terms": "1 year minimum"
+      }
+     ]
+    },
+    {
+     "id": "NY",
+     "name": "New York",
+     "programs": [
+      {
+       "name": "Voluntary Self-Exclusion",
+       "by": "New York State Gaming Commission",
+       "covers": "All legal gaming in New York",
+       "url": "https://gaming.ny.gov/voluntary-self-exclusion",
+       "how": "Paper form. Free e-notary through the NY Council on Problem Gambling",
+       "terms": "1, 3 or 5 years, or lifetime. You're removed 30 days after the end unless you renew",
+       "needs": [
+        "The completed self-exclusion form",
+        "A recent photo",
+        "A notary if you mail it (the NY Council on Problem Gambling offers a free e-notary)"
+       ],
+       "steps": [
+        "Download the Voluntary Self-Exclusion Form.",
+        "Hand it in with a recent photo at any licensed gaming facility, or at the Commission in Schenectady.",
+        "Or mail it notarized. For a free e-notary, call the NY Council on Problem Gambling at 518-903-0217."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "NC",
+     "name": "North Carolina",
+     "programs": [
+      {
+       "name": "Voluntary Self-Exclusion",
+       "by": "North Carolina State Lottery Commission",
+       "covers": "Online sports and pari-mutuel",
+       "url": "https://ncgaming.gov/responsible-gaming-2/",
+       "how": "Online form through DocuSign, or at a Lottery claims center",
+       "terms": "1, 3 or 5 years, or lifetime"
+      }
+     ]
+    },
+    {
+     "id": "ND",
+     "name": "North Dakota",
+     "programs": [],
+     "note": "No statewide program. Casino gambling is tribal."
+    },
+    {
+     "id": "OH",
+     "name": "Ohio",
+     "programs": [
+      {
+       "name": "Time Out Ohio",
+       "by": "Ohio Casino Control and Lottery Commissions",
+       "covers": "Casinos, racinos and sports betting",
+       "url": "https://timeoutohio.com/",
+       "how": "Online 24/7 at timeout.ohio.gov, in person or by email",
+       "terms": "1 or 5 years, or lifetime"
+      }
+     ]
+    },
+    {
+     "id": "OK",
+     "name": "Oklahoma",
+     "programs": [
+      {
+       "name": "Statewide Casino Self-Exclusion",
+       "by": "Oklahoma Association for Problem and Compulsive Gambling (OAPGG)",
+       "covers": "Participating tribal casinos and Remington Park",
+       "url": "https://www.oapgg.org/self-exclusion",
+       "terms": "1, 3, 5 or 10 years. Can't be changed once you're added",
+       "how": "Online with a short video notary session, by notarized mail, or in person in Norman",
+       "needs": [
+        "A copy of your driver's license",
+        "A recent photo of you (a selfie is fine, not your license photo)"
+       ],
+       "steps": [
+        "Fill in the electronic form on the OAPGG site.",
+        "Initial each statement about what self-exclusion means.",
+        "OAPGG staff book a short online notary call to confirm it's you."
+       ]
+      }
+     ],
+     "note": "The Oklahoma Lottery runs its own separate self-exclusion. Ask the Lottery directly."
+    },
+    {
+     "id": "OR",
+     "name": "Oregon",
+     "programs": [],
+     "note": "No statewide list. Sports betting runs through DraftKings for the Oregon Lottery, so self-exclude inside the DraftKings app (1 to 5 years). Tribal casinos are separate. Help: 1-877-MY-LIMIT."
+    },
+    {
+     "id": "PA",
+     "name": "Pennsylvania",
+     "programs": [
+      {
+       "name": "Self-Exclusion Programs",
+       "by": "Pennsylvania Gaming Control Board",
+       "covers": "Casinos, online casino and sports, video gaming terminals and fantasy",
+       "url": "https://pgcb.pa.gov/SelfExclusion",
+       "terms": "1 year minimum",
+       "how": "One online portal for all four programs",
+       "needs": [
+        "First and last name",
+        "Last 4 digits of your Social Security number",
+        "Date of birth",
+        "A phone, because the app takes live photos"
+       ],
+       "steps": [
+        "Create an account on the PGCB portal.",
+        "Log in and pick the programs to join.",
+        "Take the live photos and finish enrollment."
+       ]
+      }
+     ],
+     "note": "The PA Lottery runs a separate iLottery exclusion."
+    },
+    {
+     "id": "RI",
+     "name": "Rhode Island",
+     "programs": [
+      {
+       "name": "iLottery Self-Exclusion",
+       "by": "Rhode Island Lottery",
+       "covers": "Online lottery",
+       "url": "https://www.rilot.com/content/interactive/ilottery/en/responsible-gambling/self-exclusion-and-timeout.html",
+       "terms": "1 or 5 years. Can't be reversed early",
+       "how": "Inside your iLottery account, or call 1-800-288-2485"
+      }
+     ],
+     "note": "For Bally's Twin River Lincoln and Tiverton, ask casino staff about the casino self-exclusion list. Help: 1-877-9GAMBLE.",
+     "help": [
+      {
+       "label": "RI Problem Gambling Hotline 1-877-942-6253",
+       "url": "tel:18779426253"
+      }
+     ]
+    },
+    {
+     "id": "SC",
+     "name": "South Carolina",
+     "programs": [],
+     "note": "No legal casinos and no statewide program. Helpline: 1-877-452-5155."
+    },
+    {
+     "id": "SD",
+     "name": "South Dakota",
+     "programs": [
+      {
+       "name": "Deadwood Self-Exclusion",
+       "by": "Deadwood Gaming Association and South Dakota Commission on Gaming",
+       "covers": "Deadwood casinos",
+       "url": "https://www.deadwood.com/deadwood-gaming-association/patron-protection-information/",
+       "how": "Ask staff at the casino. They help you fill in and sign the form"
+      }
+     ],
+     "note": "Tribal casinos are separate."
+    },
+    {
+     "id": "TN",
+     "name": "Tennessee",
+     "programs": [
+      {
+       "name": "Sports Wagering Self-Exclusion",
+       "by": "Tennessee Sports Wagering Council",
+       "covers": "Online sports betting with every licensed sportsbook",
+       "url": "https://www.tn.gov/swac/forms/self-exclusion.html"
+      }
+     ],
+     "note": "Fantasy sports exclusion is done app by app."
+    },
+    {
+     "id": "TX",
+     "name": "Texas",
+     "programs": [],
+     "note": "No statewide program. Only racing is legal. Call 1-800-357-7377 (Texas Council)."
+    },
+    {
+     "id": "UT",
+     "name": "Utah",
+     "programs": [],
+     "note": "Utah bans all gambling, so there is no program."
+    },
+    {
+     "id": "VT",
+     "name": "Vermont",
+     "programs": [
+      {
+       "name": "Exclusion List",
+       "by": "Vermont Department of Liquor and Lottery",
+       "covers": "Mobile sports betting",
+       "url": "https://liquorandlottery.vermont.gov/exclusion-list",
+       "how": "Online",
+       "terms": "1, 3 or 5 years, or lifetime",
+       "needs": [
+        "Your email and cell phone for a one-time code",
+        "A photo ID, plus a selfie and a clear photo of the ID",
+        "Your Social Security number"
+       ],
+       "steps": [
+        "Create an account on the state portal.",
+        "Tap New Workflow, then DLL Exclusion List.",
+        "Fill in the form and agree to the terms."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "VA",
+     "name": "Virginia",
+     "programs": [
+      {
+       "name": "Voluntary Exclusion Program",
+       "by": "Virginia Lottery",
+       "covers": "Casinos, online sports, account-based lottery, charitable gaming and racing",
+       "url": "https://www.valottery.com/playingmatters/voluntaryexclusionprogram",
+       "terms": "2 or 5 years online. Lifetime in person",
+       "how": "Online through DocuSign for 2 or 5 years. For lifetime, call 804-692-7185 to book an in-person visit"
+      }
+     ]
+    },
+    {
+     "id": "WA",
+     "name": "Washington",
+     "programs": [
+      {
+       "name": "Statewide Self-Exclusion",
+       "by": "Washington State Gambling Commission",
+       "covers": "House-banked card rooms",
+       "url": "https://wsgc.wa.gov/responsible-gaming-self-exclusion/self-exclusion-voluntarily-exclude-yourself-gambling-activities",
+       "how": "Notarized form by mail, in person, or at a card room",
+       "form": "https://wsgc.wa.gov/sites/default/files/2025-05/4-034-self-exclusion.pdf",
+       "terms": "1, 3, 5 or 10 years. Can't be removed early"
+      },
+      {
+       "name": "Lottery Self-Exclusion",
+       "by": "Washington's Lottery",
+       "covers": "Lottery",
+       "url": "https://www.walottery.com/responsibility/SelfExclusion.aspx",
+       "terms": "1, 3 or 5 years. Can't end early",
+       "how": "Printed form, in person at a Lottery office or by notarized mail"
+      }
+     ],
+     "note": "Sports betting is tribal only. Exclude at each tribal casino."
+    },
+    {
+     "id": "WV",
+     "name": "West Virginia",
+     "programs": [
+      {
+       "name": "Self-Exclusion Program",
+       "by": "West Virginia Lottery",
+       "covers": "Casinos, racetracks and their online casino and sports apps",
+       "url": "https://wvlottery.com/iplay-with-purpose/self-exclusion",
+       "how": "Notarized form by mail, or in person"
+      }
+     ]
+    },
+    {
+     "id": "WI",
+     "name": "Wisconsin",
+     "programs": [],
+     "note": "No statewide program. Tribal casinos run their own. Call 1-800-GAMBLE-5."
+    },
+    {
+     "id": "WY",
+     "name": "Wyoming",
+     "programs": [
+      {
+       "name": "National Voluntary Self-Exclusion Program (NVSEP)",
+       "by": "Wyoming Gaming Commission, through idPair",
+       "covers": "Online sports betting and racing",
+       "url": "https://www.nvsep.org/",
+       "how": "Online through NVSEP",
+       "steps": [
+        "Tap Self-Exclude Now on the NVSEP site.",
+        "Pick the states and programs you want covered.",
+        "Submit the forms online. NVSEP adds a free online notary where a state needs one."
+       ],
+       "filesForYou": true
+      }
+     ]
+    }
+   ],
+   "national": [
+    {
+     "name": "National Voluntary Self-Exclusion Program (NVSEP)",
+     "by": "idPair",
+     "covers": "Participating states, casinos and apps, including PrizePicks, Underdog, Dabble and Splash in all 50 states",
+     "url": "https://www.nvsep.org/",
+     "how": "Online, free. Free online notary where a state needs one",
+     "steps": [
+      "Tap Self-Exclude Now on the NVSEP site.",
+      "Pick the states and programs you want covered.",
+      "Submit the forms online. NVSEP adds a free online notary where a state needs one."
+     ],
+     "filesForYou": true
+    }
+   ],
+   "help": [
+    {
+     "label": "Call 1-800-MY-RESET",
+     "url": "tel:18006973738"
+    },
+    {
+     "label": "Text 1-800-MY-RESET",
+     "url": "sms:18006973738"
+    },
+    {
+     "label": "Chat online",
+     "url": "https://www.ncpgambling.org/help-treatment/chat/"
+    }
+   ]
+  },
+  {
+   "id": "CA",
+   "name": "Canada",
+   "flag": "🇨🇦",
+   "subLabel": "Province or territory",
+   "subregions": [
+    {
+     "id": "AB",
+     "name": "Alberta",
+     "programs": [
+      {
+       "name": "AGLC Centralized Self-Exclusion",
+       "by": "Alberta Gaming, Liquor and Cannabis (AGLC)",
+       "covers": "All Alberta casinos, racing entertainment centres and PlayAlberta.ca",
+       "url": "https://aglc.ca/gaming/self-exclusion",
+       "how": "Book a virtual sign-up on Microsoft Teams by phone or email (se@aglc.ca), or go to a GameSense Info Centre",
+       "phone": "18444688034",
+       "terms": "6 months, or 1, 2 or 3 years. Starts right away and can't be cancelled",
+       "needs": [
+        "A government photo ID, like a driver's licence or passport",
+        "A device with a camera for the video call"
+       ],
+       "steps": [
+        "Call 1-844-468-8034 or email se@aglc.ca to book a virtual sign-up.",
+        "On the call, staff check your ID and take your photo.",
+        "Sign the agreement electronically through DocuSign."
+       ]
+      }
+     ],
+     "help": [
+      {
+       "label": "Alberta Addiction Helpline 1-866-332-2322",
+       "url": "tel:18663322322"
+      }
+     ]
+    },
+    {
+     "id": "BC",
+     "name": "British Columbia",
+     "programs": [
+      {
+       "name": "Game Break",
+       "by": "BC Lottery Corporation (BCLC)",
+       "covers": "Casinos, community gaming centres, bingo halls and PlayNow.com",
+       "url": "https://www.gamesense.com/support/voluntary-self-exclusion.html",
+       "terms": "6 months, or 1, 2 or 3 years",
+       "how": "In person, by video with a GameSense Advisor, or inside PlayNow (online only)",
+       "phone": "18668150222",
+       "note": "If you do nothing when it ends, you stay excluded for another 12 months. To come back you take the Game Plan course.",
+       "steps": [
+        "Visit any casino, gaming centre or bingo hall, or book a video call with a GameSense Advisor (1-866-815-0222, press 3).",
+        "Pick 6 months, or 1, 2 or 3 years.",
+        "The advisor takes your photo. For PlayNow only, use Take A Game Break in your account."
+       ],
+       "needs": [
+        "A government photo ID (in person)"
+       ]
+      }
+     ],
+     "help": [
+      {
+       "label": "BC Problem Gambling Help Line 1-888-795-6111",
+       "url": "tel:18887956111"
+      }
+     ]
+    },
+    {
+     "id": "MB",
+     "name": "Manitoba",
+     "programs": [
+      {
+       "name": "Voluntary Self-Exclusion",
+       "by": "Manitoba Liquor & Lotteries",
+       "covers": "Casinos of Winnipeg, the Shark Club Gaming Centre and PlayNow.com, or any mix",
+       "url": "https://www.mbll.ca/content/gambling",
+       "how": "In person at Club Regent or McPhillips Station, by appointment, or online in PlayNow (PlayNow only)",
+       "phone": "2049572500",
+       "note": "For an appointment, call 204-957-2500 ext. 8468."
+      }
+     ],
+     "help": [
+      {
+       "label": "Manitoba 24-hour Gambling Helpline 1-800-463-1554",
+       "url": "tel:18004631554"
+      }
+     ]
+    },
+    {
+     "id": "NB",
+     "name": "New Brunswick",
+     "programs": [
+      {
+       "name": "Voluntary Self-Exclusion",
+       "by": "New Brunswick Lotteries and Gaming Corporation",
+       "covers": "Casino New Brunswick",
+       "url": "https://www2.gnb.ca/content/gnb/en/departments/finance/lotteries_and_gaming_corporation/responsible_gaming.html",
+       "how": "At the Responsible Gaming Information Centre inside Casino New Brunswick, Moncton",
+       "phone": "5068614699",
+       "fr": {
+        "name": "Autoexclusion volontaire",
+        "covers": "Casino Nouveau-Brunswick",
+        "how": "Au Centre d'information sur le jeu responsable, à l'intérieur du Casino Nouveau-Brunswick, à Moncton"
+       }
+      },
+      {
+       "name": "alc.ca Self-Exclusion",
+       "by": "Atlantic Lottery",
+       "covers": "alc.ca online gambling",
+       "url": "https://www.alc.ca/content/alc/en/corporate/playwise/player-tools.html",
+       "terms": "6, 12, 24 or 36 months",
+       "how": "Inside your alc.ca account, under PlayWise tools",
+       "fr": {
+        "name": "Autoexclusion sur alc.ca",
+        "covers": "Le jeu en ligne sur alc.ca",
+        "terms": "6, 12, 24 ou 36 mois",
+        "how": "Dans votre compte alc.ca, sous les outils PlayWise"
+       }
+      }
+     ]
+    },
+    {
+     "id": "NL",
+     "name": "Newfoundland and Labrador",
+     "programs": [
+      {
+       "name": "alc.ca Self-Exclusion",
+       "by": "Atlantic Lottery",
+       "covers": "alc.ca online gambling",
+       "url": "https://www.alc.ca/content/alc/en/corporate/playwise/player-tools.html",
+       "terms": "6, 12, 24 or 36 months",
+       "how": "Inside your alc.ca account, under PlayWise tools",
+       "fr": {
+        "name": "Autoexclusion sur alc.ca",
+        "covers": "Le jeu en ligne sur alc.ca",
+        "terms": "6, 12, 24 ou 36 mois",
+        "how": "Dans votre compte alc.ca, sous les outils PlayWise"
+       }
+      }
+     ]
+    },
+    {
+     "id": "NS",
+     "name": "Nova Scotia",
+     "programs": [
+      {
+       "name": "Voluntary Self-Exclusion",
+       "by": "Nova Scotia Gaming",
+       "covers": "Both Nova Scotia casinos",
+       "url": "https://yourbestbet.ca/resources/voluntary-self-exclusion/",
+       "how": "Ask any casino staff member, or visit or call the Responsible Gambling Resource Centre",
+       "phone": "9024248663",
+       "terms": "6 months, 1 or 3 years, or indefinite"
+      },
+      {
+       "name": "alc.ca Self-Exclusion",
+       "by": "Atlantic Lottery",
+       "covers": "alc.ca online gambling",
+       "url": "https://www.alc.ca/content/alc/en/corporate/playwise/player-tools.html",
+       "terms": "6, 12, 24 or 36 months",
+       "how": "Inside your alc.ca account, under PlayWise tools",
+       "fr": {
+        "name": "Autoexclusion sur alc.ca",
+        "covers": "Le jeu en ligne sur alc.ca",
+        "terms": "6, 12, 24 ou 36 mois",
+        "how": "Dans votre compte alc.ca, sous les outils PlayWise"
+       }
+      }
+     ]
+    },
+    {
+     "id": "ON",
+     "name": "Ontario",
+     "programs": [
+      {
+       "name": "BetGuard",
+       "by": "iGaming Ontario",
+       "covers": "Every regulated online gambling site in Ontario, including OLG.ca",
+       "url": "https://www.betguard.ca/",
+       "terms": "6 months, 1 year, 5 years or a custom term. Cannot be shortened",
+       "how": "Online in about 5 minutes",
+       "phone": "18337767171",
+       "note": "It doesn't cover in-person casinos. Use My PlayBreak for those.",
+       "needs": [
+        "One valid government ID",
+        "A phone or computer with a camera for a quick face check"
+       ],
+       "steps": [
+        "Create your BetGuard account. It takes under 5 minutes.",
+        "Confirm your identity with your ID and a face scan.",
+        "Choose 6 months, 1 year, 5 years or a custom term."
+       ],
+       "fr": {
+        "covers": "Tous les sites de jeu en ligne réglementés en Ontario, y compris OLG.ca",
+        "terms": "6 mois, 1 an, 5 ans ou une durée personnalisée. Impossible de l'écourter",
+        "how": "En ligne, en environ 5 minutes",
+        "note": "Ne couvre pas les casinos physiques. Utilisez Ma pause jeu pour ceux-ci.",
+        "needs": [
+         "Une pièce d'identité gouvernementale valide",
+         "Un téléphone ou un ordinateur avec caméra pour une vérification du visage"
+        ],
+        "steps": [
+         "Créez votre compte BetGuard. Cela prend moins de 5 minutes.",
+         "Confirmez votre identité avec votre pièce d'identité et une vérification du visage.",
+         "Choisissez 6 mois, 1 an, 5 ans ou une durée personnalisée."
+        ]
+       }
+      },
+      {
+       "name": "My PlayBreak",
+       "by": "OLG",
+       "covers": "OLG casinos, charitable gaming centres and OLG.ca",
+       "url": "https://www.olg.ca/en/my-play-break.html",
+       "terms": "Casinos: 3 months to 5 years. OLG.ca: 1 day to 5 years",
+       "how": "For casinos, call 1-800-387-0098 or ask staff on site. For OLG.ca, use the My PlayBreak tab under My Account",
+       "phone": "18003870098",
+       "steps": [
+        "Call the OLG Support Centre at 1-800-387-0098, or ask staff at a casino or PlaySmart Centre.",
+        "Pick your term and agree to the terms.",
+        "For casinos, staff take your photo."
+       ],
+       "fr": {
+        "name": "Ma pause jeu (My PlayBreak)",
+        "covers": "Les casinos d'OLG, les centres de jeux de bienfaisance et OLG.ca",
+        "terms": "Casinos : de 3 mois à 5 ans. OLG.ca : de 1 jour à 5 ans",
+        "how": "Pour les casinos, appelez le 1-800-387-0098 ou adressez-vous au personnel sur place. Pour OLG.ca, utilisez l'onglet My PlayBreak sous Mon compte",
+        "steps": [
+         "Appelez le Centre de soutien d'OLG au 1-800-387-0098, ou adressez-vous au personnel d'un casino ou d'un Centre PlaySmart.",
+         "Choisissez votre durée et acceptez les conditions.",
+         "Pour les casinos, le personnel prend votre photo."
+        ]
+       }
+      }
+     ],
+     "help": [
+      {
+       "label": "ConnexOntario 1-866-531-2600",
+       "url": "tel:18665312600"
+      }
+     ]
+    },
+    {
+     "id": "PE",
+     "name": "Prince Edward Island",
+     "programs": [
+      {
+       "name": "Break in Play",
+       "by": "Red Shores",
+       "covers": "Gaming floors at Red Shores Charlottetown and Summerside",
+       "url": "https://redshores.ca/playwise/",
+       "terms": "30, 60 or 90 days, or 6, 12, 24 or 36 months",
+       "how": "Talk to a PlayWise Advisor at either location",
+       "phone": "9026204267"
+      },
+      {
+       "name": "alc.ca Self-Exclusion",
+       "by": "Atlantic Lottery",
+       "covers": "alc.ca online gambling",
+       "url": "https://www.alc.ca/content/alc/en/corporate/playwise/player-tools.html",
+       "terms": "6, 12, 24 or 36 months",
+       "how": "Inside your alc.ca account, under PlayWise tools",
+       "fr": {
+        "name": "Autoexclusion sur alc.ca",
+        "covers": "Le jeu en ligne sur alc.ca",
+        "terms": "6, 12, 24 ou 36 mois",
+        "how": "Dans votre compte alc.ca, sous les outils PlayWise"
+       }
+      }
+     ],
+     "help": [
+      {
+       "label": "PEI Problem Gambling Help Line 1-855-255-4255",
+       "url": "tel:18552554255"
+      }
+     ]
+    },
+    {
+     "id": "QC",
+     "name": "Quebec",
+     "programs": [
+      {
+       "name": "Self-Exclusion",
+       "by": "Loto-Québec",
+       "covers": "Loto-Québec casinos and gaming halls, and its online gambling site",
+       "url": "https://bienjouer.lotoquebec.com/en/self-exclusion/",
+       "terms": "3 months to 5 years (online or in person). Online breaks of 1 to 89 days too",
+       "how": "Loto-Québec staff help by phone or on site. Online, use the self-exclusion in your account",
+       "fr": {
+        "name": "Autoexclusion",
+        "covers": "Les casinos et salons de jeux de Loto-Québec, et son site de jeu en ligne",
+        "terms": "De 3 mois à 5 ans (en ligne ou sur place). Des pauses en ligne de 1 à 89 jours sont aussi offertes",
+        "how": "Le personnel de Loto-Québec vous aide par téléphone ou sur place. En ligne, utilisez l'autoexclusion dans votre compte"
+       }
+      }
+     ]
+    },
+    {
+     "id": "SK",
+     "name": "Saskatchewan",
+     "programs": [
+      {
+       "name": "Voluntary Self-Exclusion",
+       "by": "Saskatchewan Indian Gaming Authority (SIGA)",
+       "covers": "All Saskatchewan casinos: the 7 SIGA casinos plus Casino Regina and Casino Moose Jaw",
+       "url": "https://www.siga.ca/responsible-gaming/voluntary-self-exclusion/",
+       "how": "At any SIGA casino, or by appointment at SIGA's office in Saskatoon. Staff check your ID and take your photo",
+       "terms": "6 months to 5 years"
+      }
+     ],
+     "help": [
+      {
+       "label": "Saskatchewan Problem Gambling Helpline 1-800-306-6789",
+       "url": "tel:18003066789"
+      }
+     ]
+    },
+    {
+     "id": "NT",
+     "name": "Northwest Territories",
+     "programs": [],
+     "note": "No self-exclusion program. Help line: 1-800-661-0844.",
+     "help": [
+      {
+       "label": "NWT Help Line 1-800-661-0844",
+       "url": "tel:18006610844"
+      }
+     ]
+    },
+    {
+     "id": "NU",
+     "name": "Nunavut",
+     "programs": [],
+     "note": "No self-exclusion program. Kamatsiaqtut Help Line: 1-800-265-3333.",
+     "help": [
+      {
+       "label": "Kamatsiaqtut Help Line 1-800-265-3333",
+       "url": "tel:18002653333"
+      }
+     ]
+    },
+    {
+     "id": "YT",
+     "name": "Yukon",
+     "programs": [],
+     "note": "No self-exclusion program. Mental Wellness and Substance Use Services: 1-866-456-3838.",
+     "help": [
+      {
+       "label": "Yukon Mental Wellness 1-866-456-3838",
+       "url": "tel:18664563838"
+      }
+     ]
+    }
+   ],
+   "national": [],
+   "help": [
+    {
+     "label": "Find gambling help in your province",
+     "url": "https://www.responsiblegambling.org/for-the-public/problem-gambling-help/help-for-canadians/"
+    }
+   ]
+  },
+  {
+   "id": "GB",
+   "name": "United Kingdom",
+   "flag": "🇬🇧",
+   "national": [
+    {
+     "name": "GAMSTOP",
+     "by": "The National Online Self Exclusion Scheme",
+     "covers": "Every online gambling site and app licensed in Great Britain",
+     "url": "https://www.gamstop.co.uk/",
+     "terms": "6 months, 1 year or 5 years minimum",
+     "how": "Online, free",
+     "steps": [
+      "Tap Register now on the GAMSTOP site.",
+      "Enter your details and pick 6 months, 1 year or 5 years.",
+      "Keep your details up to date so the block keeps working."
+     ]
+    },
+    {
+     "name": "Land-based schemes (SENSE, MOSES and others)",
+     "by": "Listed by the Gambling Commission",
+     "covers": "Casinos, betting shops, arcades and bingo",
+     "url": "https://www.gamblingcommission.gov.uk/public-and-players/page/free-multi-operator-and-national-self-exclusion-schemes"
+    }
+   ],
+   "help": [
+    {
+     "label": "National Gambling Helpline 0808 8020 133",
+     "url": "tel:08088020133"
+    }
+   ]
+  },
+  {
+   "id": "IE",
+   "name": "Ireland",
+   "flag": "🇮🇪",
+   "national": [],
+   "note": "Ireland's National Gambling Exclusion Register is being built by the Gambling Regulatory Authority and is not open yet. Until it opens, self-exclude inside each app you use.",
+   "comingUrl": "https://www.grai.ie/",
+   "help": [
+    {
+     "label": "Find a helpline in Ireland",
+     "url": "https://findahelpline.com/countries/ie/topics/gambling"
+    }
+   ]
+  },
+  {
+   "id": "AU",
+   "name": "Australia",
+   "flag": "🇦🇺",
+   "national": [
+    {
+     "name": "BetStop",
+     "by": "Australian Communications and Media Authority (ACMA)",
+     "covers": "Every licensed online and phone wagering provider in Australia",
+     "url": "https://www.betstop.gov.au/",
+     "terms": "3 months minimum, up to lifetime. Cannot be shortened",
+     "how": "Online, free, about 5 minutes",
+     "steps": [
+      "Tap Register now on the BetStop site.",
+      "Verify who you are and choose your exclusion period.",
+      "You can name someone to support you while you're excluded."
+     ]
+    }
+   ],
+   "note": "BetStop does not cover pubs, clubs or casinos. Ask your state's venue exclusion program for those.",
+   "help": [
+    {
+     "label": "Gambling Help Online 1800 858 858",
+     "url": "tel:1800858858"
+    }
+   ]
+  },
+  {
+   "id": "NL",
+   "name": "Netherlands",
+   "flag": "🇳🇱",
+   "national": [
+    {
+     "name": "Cruks",
+     "by": "Kansspelautoriteit",
+     "covers": "Licensed online gambling, Holland Casino and arcades",
+     "url": "https://www.cruksregister.nl/",
+     "terms": "6 months minimum",
+     "how": "Online with DigiD, starts right away. Or by paper form",
+     "steps": [
+      "Log in to Cruks with your DigiD.",
+      "Choose how long your gambling stop lasts (6 months minimum).",
+      "Licensed casinos, arcades and gambling sites must refuse you from then on."
+     ]
+    }
+   ],
+   "help": [
+    {
+     "label": "OpenOverGokken (24/7 help)",
+     "url": "https://www.openovergokken.nl/"
+    }
+   ]
+  },
+  {
+   "id": "DE",
+   "name": "Germany",
+   "flag": "🇩🇪",
+   "national": [
+    {
+     "name": "OASIS Selbstsperre",
+     "by": "Regierungspräsidium Darmstadt",
+     "covers": "All licensed gambling, online and in person",
+     "url": "https://rp-darmstadt.hessen.de/oasis-eintragung",
+     "terms": "3 months minimum for a self-ban. It does not end on its own",
+     "how": "Online form, or through any licensed operator",
+     "needs": [
+      "A signed self-ban application",
+      "A copy of your Personalausweis or passport (a driver's license isn't accepted)"
+     ]
+    }
+   ],
+   "help": [
+    {
+     "label": "BZgA helpline 0800 1 37 27 00",
+     "url": "tel:08001372700"
+    }
+   ]
+  },
+  {
+   "id": "SE",
+   "name": "Sweden",
+   "flag": "🇸🇪",
+   "national": [
+    {
+     "name": "Spelpaus",
+     "by": "Spelinspektionen",
+     "covers": "All registered gambling with every company licensed in Sweden",
+     "url": "https://www.spelpaus.se/",
+     "terms": "10 days, or 1, 3 or 6 months, or until further notice (12 months minimum). Can't be ended early",
+     "how": "Online with BankID or another e-ID",
+     "steps": [
+      "Choose your exclusion period on spelpaus.se.",
+      "Tick the box to exclude yourself from all Swedish-licensed gambling.",
+      "Approve with BankID, Freja eID+ or a foreign eID."
+     ]
+    }
+   ],
+   "help": [
+    {
+     "label": "Stödlinjen 020-81 91 00",
+     "url": "tel:020819100"
+    }
+   ]
+  },
+  {
+   "id": "DK",
+   "name": "Denmark",
+   "flag": "🇩🇰",
+   "national": [
+    {
+     "name": "ROFUS",
+     "by": "Spillemyndigheden",
+     "covers": "Online gambling and land-based casinos licensed in Denmark",
+     "url": "https://www.rofus.nu/en",
+     "terms": "24 hours, 1, 3 or 6 months, or permanent. Cannot be cancelled",
+     "how": "Online with MitID, form 9-01, or by phone on 72 38 60 20 (Danish only)"
+    }
+   ],
+   "help": [
+    {
+     "label": "StopSpillet 70 22 28 25",
+     "url": "tel:70222825"
+    }
+   ]
+  },
+  {
+   "id": "ES",
+   "name": "Spain",
+   "flag": "🇪🇸",
+   "national": [
+    {
+     "name": "RGIAJ",
+     "by": "Dirección General de Ordenación del Juego",
+     "covers": "Online gambling across Spain, plus gaming venues where ID is checked",
+     "url": "https://www.ordenacionjuego.es/en/participantes-juego/juego-seguro/rgiaj",
+     "how": "Online with a digital certificate, takes effect right away. Or by form at a public registry office"
+    }
+   ],
+   "help": [
+    {
+     "label": "Find a helpline in Spain",
+     "url": "https://findahelpline.com/countries/es/topics/gambling"
+    }
+   ]
+  },
+  {
+   "id": "PT",
+   "name": "Portugal",
+   "flag": "🇵🇹",
+   "national": [
+    {
+     "name": "Autoexclusão",
+     "by": "Serviço de Regulação e Inspeção de Jogos (SRIJ)",
+     "covers": "Every licensed online gambling and betting site in Portugal",
+     "url": "https://www.srij.turismodeportugal.pt/pt/sos-jogadores/autoexclusao-e-proibicao",
+     "terms": "3 months minimum, or indefinite. Can't be cancelled before the minimum ends",
+     "how": "Online form on the SRIJ site, built for phones"
+    }
+   ],
+   "help": [
+    {
+     "label": "Find a helpline in Portugal",
+     "url": "https://findahelpline.com/countries/pt/topics/gambling"
+    }
+   ]
+  },
+  {
+   "id": "IT",
+   "name": "Italy",
+   "flag": "🇮🇹",
+   "national": [
+    {
+     "name": "Autoesclusione dal gioco a distanza",
+     "by": "Agenzia delle Dogane e dei Monopoli (ADM)",
+     "covers": "Every online gambling site licensed in Italy",
+     "url": "https://adm.gov.it/portale/en/autoesclusione-dal-gioco-a-distanza-giochi",
+     "terms": "30, 60 or 90 days, or indefinitely",
+     "how": "On the ADM portal with SPID, CIE or CNS, or through any licensed operator",
+     "note": "You can block all operators, a single operator, or a single type of game."
+    }
+   ],
+   "help": [
+    {
+     "label": "Telefono Verde 800 55 88 22",
+     "url": "tel:800558822"
+    }
+   ]
+  },
+  {
+   "id": "FR",
+   "name": "France",
+   "flag": "🇫🇷",
+   "national": [
+    {
+     "name": "Interdiction volontaire de jeux",
+     "by": "Autorité nationale des jeux (ANJ)",
+     "covers": "Casinos and gaming clubs, every ANJ-licensed site, and FDJ and PMU account play",
+     "url": "https://interdictiondejeux.anj.fr/",
+     "terms": "3 years minimum. It stays in place until you ask to lift it",
+     "how": "Online with your ID and a live selfie (often decided in days), or by registered letter",
+     "needs": [
+      "A readable copy of a valid ID document"
+     ],
+     "fr": {
+      "covers": "Les casinos et clubs de jeux, tous les sites agréés par l'ANJ, et les jeux FDJ et PMU joués avec un compte joueur",
+      "terms": "3 ans minimum. Elle reste en place jusqu'à ce que vous demandiez sa levée",
+      "how": "En ligne avec votre pièce d'identité et un selfie dynamique (décision souvent en quelques jours), ou par lettre recommandée",
+      "needs": [
+       "Une copie lisible d'une pièce d'identité valide"
+      ],
+      "steps": [
+       "Ouvrez le service « Demander à être interdit » sur le portail de l'ANJ.",
+       "Envoyez une copie de votre pièce d'identité.",
+       "Confirmez votre identité avec un selfie dynamique, ou envoyez votre demande par lettre recommandée."
+      ]
+     }
+    }
+   ],
+   "help": [
+    {
+     "label": "Joueurs Info Service 09 74 75 13 13",
+     "url": "tel:0974751313"
+    }
+   ]
+  },
+  {
+   "id": "BE",
+   "name": "Belgium",
+   "flag": "🇧🇪",
+   "national": [
+    {
+     "name": "EPIS access ban",
+     "by": "Gaming Commission",
+     "covers": "Casinos, arcades and betting shops, online and in person",
+     "url": "https://gamingcommission.be/en/faq/exclusions/how-can-i-request-an-exclusion",
+     "how": "Electronic form with your Belgian ID card and a card reader, or itsme. Non-residents use a separate form. Or a signed paper form by post",
+     "needs": [
+      "A valid identity card"
+     ],
+     "fr": {
+      "name": "Interdiction d'accès EPIS",
+      "covers": "Les casinos, salles de jeux automatiques et agences de paris, en ligne et sur place",
+      "how": "Formulaire électronique avec votre carte d'identité belge et un lecteur de carte, ou itsme. Les non-résidents utilisent un autre formulaire. Ou un formulaire papier signé, envoyé par la poste",
+      "needs": [
+       "Une carte d'identité valide"
+      ]
+     }
+    }
+   ],
+   "help": [
+    {
+     "label": "SOS Gambling 0800 35 777",
+     "url": "tel:080035777"
+    }
+   ]
+  }
+ ]
+}
